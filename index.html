@@ -6,11 +6,20 @@
   <head>
     <title>Alex Gagliano | AI for Science</title>
     <meta charset="utf-8" />
+    <meta name="description" content="Alex Gagliano works at the intersection of AI and the physical sciences: benchmarks and post-training for language models in computational physics, verifiable simulation code, and multimodal foundation models for science." />
+    <meta property="og:title" content="Alex Gagliano | AI for Science" />
+    <meta property="og:description" content="Alex Gagliano works at the intersection of AI and the physical sciences: benchmarks and post-training for language models in computational physics, verifiable simulation code, and multimodal foundation models for science." />
+    <meta property="og:image" content="https://alexandergagliano.github.io/images/profilePic.jpeg" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1, user-scalable=no"
     />
     <link rel="stylesheet" href="assets/css/main.css" />
+    <style>
+      .quick-links { margin-top: -1em; }
+      .quick-links a { margin-right: 0.25em; }
+      .takeaway { display: block; color: #777; font-size: 0.9em; margin-top: 0.2em; }
+    </style>
   </head>
   <body class="is-preload">
     <!-- Header -->
@@ -39,8 +48,15 @@
         <header class="major">
           <h2>Alex Gagliano</h2>
         </header>
+        <p class="quick-links">
+          <a href="pdfs/GaglianoCV_1226.pdf" rel="noreferrer noopener" target="_blank">CV</a> &middot;
+          <a href="https://ui.adsabs.harvard.edu/public-libraries/0FEENU7pQGOO14vVtkj2og" rel="noreferrer noopener" target="_blank">Publications</a> &middot;
+          <a href="https://github.com/alexandergagliano" rel="noreferrer noopener" target="_blank">GitHub</a> &middot;
+          <a href="https://www.linkedin.com/in/alexgagliano" rel="noreferrer noopener" target="_blank">LinkedIn</a> &middot;
+          alexandertgagliano[at]gmail.com
+        </p>
         <p>
-          I’m a Lead Research Scientist at Physical Superintelligence in Cambridge, MA, where I build evaluations, environments, and agents for scientific discovery.
+          I work at the intersection of AI and the physical sciences. As a Lead Research Scientist at <a href="https://psi.inc/" rel="noreferrer noopener" target="_blank">Physical Superintelligence</a> in Cambridge, MA, I focus on benchmarks and post-training for language models in computational physics, and on verifying and accelerating the simulation code they write.
         </p>
         <p>
           Before joining PSI, I was a Research Fellow with the NSF-funded <a
@@ -69,7 +85,7 @@
           <article class="col-6 col-12-xsmall work-item">
             <h3>Evaluations and Post-Training for Scientific AI</h3>
             <p>
-              Language models are increasingly used for science, but breakthroughs across most domains can't be verified in Lean. I build benchmarks and environments for computational physics research and post-train models on them (SFT, RL, and on-policy distillation).
+              Language models are increasingly used for science, but breakthroughs across most domains can't be verified in Lean. I build benchmarks and environments for computational physics research and post-train models on them (SFT, RL, and on-policy distillation), developing methods that learn efficiently from expensive, simulation-grounded rewards.
             </p>
           </article>
 
@@ -102,13 +118,13 @@
         <h2>Selected Papers</h2>
         <p>I've written 43 papers, including 7 at machine learning workshops (2 spotlights). <sup>&dagger;</sup>Denotes equal contribution.</p>
         <ul>
-          <li>Shen, Y. &amp; <b>Gagliano, A.</b> <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv251020595S" rel="noreferrer noopener" target="_blank"><i>Diffusion Autoencoders with Perceivers for Long, Irregular and Multimodal Sequences.</i></a> 2025, ICLR.</li>
-          <li>Song, J. &amp; <b>Gagliano, A.</b> <i>SNFormer: Supernova Light-Curve Forecasting with Transformers.</i> 2026, in review at MLST.</li>
-          <li>Zhang, G.<sup>&dagger;</sup>, Helfer, T.<sup>&dagger;</sup>, <b>Gagliano, A.</b>, et al. <a href="https://ui.adsabs.harvard.edu/abs/2024arXiv240816829Z" rel="noreferrer noopener" target="_blank"><i>Maven: A Multimodal Foundation Model for Supernova Science.</i></a> 2024, NeurIPS Workshops on Foundation Models for Science, Time Series in the Age of Large Models (spotlight oral), and Self-Supervised Learning.</li>
-          <li><b>Gagliano, A.</b>, Shen, Y., &amp; Villar, V. A. <a href="https://github.com/alexandergagliano/Minuet" rel="noreferrer noopener" target="_blank"><i>Minuet: A Diffusion Autoencoder for Compact Semantic Compression of Multi-Band Galaxy Images.</i></a> 2025, in review at ApJ.</li>
-          <li><b>Gagliano, A.</b>, Villar, V. A., Matsumoto, T., et al. <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv250219469G" rel="noreferrer noopener" target="_blank"><i>Evidence for an Instability-Induced Binary Merger in the Double-Peaked, Helium-Rich Type IIn Supernova 2023zkd.</i></a> 2025, ApJ.</li>
-          <li>Vidal, E., <b>Gagliano, A.</b>, &amp; Cuesta-Lazaro, C. <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv251014202V/" rel="noreferrer noopener" target="_blank"><i>Hierarchical Simulation-Based Inference of Supernova Power Sources and their Physical Properties.</i></a> 2025, ICML Workshop on Machine Learning for the Physical Sciences.</li>
-          <li><b>Gagliano, A.</b> &amp; Villar, V. A. <a href="https://ui.adsabs.harvard.edu/abs/2023arXiv231216687G" rel="noreferrer noopener" target="_blank"><i>A Physics-Informed Variational Autoencoder for Rapid Galaxy Inference and Anomaly Detection.</i></a> 2023, NeurIPS Workshop on Machine Learning and the Physical Sciences.</li>
+          <li>Shen, Y. &amp; <b>Gagliano, A.</b> <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv251020595S" rel="noreferrer noopener" target="_blank"><i>Diffusion Autoencoders with Perceivers for Long, Irregular and Multimodal Sequences.</i></a> 2025, ICLR.<span class="takeaway">Diffusion autoencoders with Perceiver encoders that learn representations of long, irregularly sampled multimodal sequences and stay robust when modalities are missing.</span></li>
+          <li>Song, J. &amp; <b>Gagliano, A.</b> <i>SNFormer: Supernova Light-Curve Forecasting with Transformers.</i> 2026, in review at MLST.<span class="takeaway">A probabilistic transformer that forecasts sparse, censored light curves with near-calibrated uncertainty, outperforming Latent-ODE-RNN, mTAN, and GRU-D.</span></li>
+          <li>Zhang, G.<sup>&dagger;</sup>, Helfer, T.<sup>&dagger;</sup>, <b>Gagliano, A.</b>, et al. <a href="https://ui.adsabs.harvard.edu/abs/2024arXiv240816829Z" rel="noreferrer noopener" target="_blank"><i>Maven: A Multimodal Foundation Model for Supernova Science.</i></a> 2024, NeurIPS Workshops on Foundation Models for Science, Time Series in the Age of Large Models (spotlight oral), and Self-Supervised Learning.<span class="takeaway">Contrastive pretraining on 0.5B simulated events, fine-tuned on limited real labels, to embed supernova light curves and spectra in a shared space. <a href="https://github.com/ThomasHelfer/multimodal-supernovae" rel="noreferrer noopener" target="_blank">[code]</a></span></li>
+          <li><b>Gagliano, A.</b>, Shen, Y., &amp; Villar, V. A. <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv251204145G/" rel="noreferrer noopener" target="_blank"><i>Minuet: A Diffusion Autoencoder for Compact Semantic Compression of Multi-Band Galaxy Images.</i></a> 2025, in review at ApJ.<span class="takeaway">A diffusion autoencoder that compresses 5M multi-band galaxy images into a 5-dimensional latent space. <a href="https://github.com/alexandergagliano/Minuet" rel="noreferrer noopener" target="_blank">[code]</a></span></li>
+          <li><b>Gagliano, A.</b>, Villar, V. A., Matsumoto, T., et al. <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv250219469G" rel="noreferrer noopener" target="_blank"><i>Evidence for an Instability-Induced Binary Merger in the Double-Peaked, Helium-Rich Type IIn Supernova 2023zkd.</i></a> 2025, ApJ.<span class="takeaway">Evidence that an unusual double-peaked, interacting supernova was triggered by a binary merger. Featured in the <a href="https://www.washingtonpost.com/science/2025/08/13/black-hole-rips-star-discovery/" rel="noreferrer noopener" target="_blank">Washington Post</a>.</span></li>
+          <li>Vidal, E., <b>Gagliano, A.</b>, &amp; Cuesta-Lazaro, C. <a href="https://ui.adsabs.harvard.edu/abs/2025arXiv251014202V/" rel="noreferrer noopener" target="_blank"><i>Hierarchical Simulation-Based Inference of Supernova Power Sources and their Physical Properties.</i></a> 2025, ICML Workshop on Machine Learning for the Physical Sciences.<span class="takeaway">Hierarchical simulation-based inference that recovers the power sources and physical properties of supernovae across a population.</span></li>
+          <li><b>Gagliano, A.</b> &amp; Villar, V. A. <a href="https://ui.adsabs.harvard.edu/abs/2023arXiv231216687G" rel="noreferrer noopener" target="_blank"><i>A Physics-Informed Variational Autoencoder for Rapid Galaxy Inference and Anomaly Detection.</i></a> 2023, NeurIPS Workshop on Machine Learning and the Physical Sciences.<span class="takeaway">A variational autoencoder with physically informed structure for rapid inference of galaxy properties and anomaly detection. <a href="https://github.com/alexandergagliano/neurIPS_physics_CVAE" rel="noreferrer noopener" target="_blank">[code]</a></span></li>
         </ul>
         <p>A full list of my publications can be found here:<br />
           <a href="https://ui.adsabs.harvard.edu/public-libraries/0FEENU7pQGOO14vVtkj2og" rel="noreferrer noopener" target="_blank" class="button">ADS Publications</a></p>
