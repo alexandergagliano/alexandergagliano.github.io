@@ -58,7 +58,7 @@
   $titleBar = $(
     '<div id="titleBar">' +
       '<span class="title">' +
-      $("#logo").html() +
+      ($("#logo").html() || "") +
       "</span>" +
       '<a href="#header" class="toggle"></a>' +
       "</div>"
